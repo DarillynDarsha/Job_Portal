@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ========== HEADER NAV ========== -->
+  <header>
+    <h1>🌐 Job Portal</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#browse-jobs">Browse Jobs</a></li>
+        <li><a href="#registration">Register</a></li>
+        <li><a href="#applied-jobs">Applied Jobs</a></li>
+        <li><a href="#post-job">Post Job</a></li>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#profile">My Profile</a></li>
+        <li><a href="#login">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== HOME ========== -->
+  <section id="home" class="page-section">
+    <h2>Welcome to the Job Portal</h2>
+    <p>Find your dream job across India’s top IT companies & startups.</p>
+  </section>
+
+  <!-- ========== BROWSE JOBS ========== -->
+  <section id="browse-jobs" class="page-section">
+    <h2>Browse Jobs</h2>
+    <select id="citySelect" onchange="handleCityChange()">
+      <option value="">-- Select City --</option>
+      <option value="Chennai">Chennai</option>
+      <option value="Bengaluru">Bengaluru</option>
+      <option value="Hyderabad">Hyderabad</option>
+      <option value="Mumbai">Mumbai</option>
+      <option value="Delhi NCR">Delhi NCR</option>
+      <option value="Pune">Pune</option>
+      <option value="Kolkata">Kolkata</option>
+      <option value="Ahmedabad">Ahmedabad</option>
+      <option value="Jaipur">Jaipur</option>
+      <option value="Lucknow">Lucknow</option>
+    </select>
+    <input type="text" id="searchBar" placeholder="Search company or role..." onkeyup="searchJobs()">
+    <div id="job-listings"></div>
+  </section>
+
+  <!-- ========== REGISTRATION ========== -->
+  <section id="registration" class="page-section">
+    <h2>Register</h2>
+    <form id="registerForm">
+      <input type="text" id="regName" placeholder="Full Name" required>
+      <input type="email" id="regEmail" placeholder="Email" required>
+      <input type="password" id="regPassword" placeholder="Password" required>
+      <button type="submit">Register</button>
+    </form>
+  </section>
+
+  <!-- ========== APPLIED JOBS ========== -->
+  <section id="applied-jobs" class="page-section">
+    <h2>Applied Jobs</h2>
+    <ul id="appliedJobsList"></ul>
+  </section>
+
+  <!-- ========== POST JOB ========== -->
+  <section id="post-job" class="page-section">
+    <h2>Post a Job</h2>
+    <form id="postJobForm">
+      <input type="text" id="jobCompany" placeholder="Company Name" required>
+      <input type="text" id="jobRole" placeholder="Job Role" required>
+      <button type="submit">Post Job</button>
+    </form>
+  </section>
+
+  <!-- ========== DASHBOARD ========== -->
+  <section id="dashboard" class="page-section">
+    <h2>Dashboard</h2>
+    <p>Applied Jobs: <span id="appliedCount">0</span></p>
+  </section>
+
+  <!-- ========== PROFILE ========== -->
+  <section id="profile" class="page-section">
+    <h2>My Profile</h2>
+    <p id="profileInfo">Not registered yet.</p>
+  </section>
+
+  <!-- ========== LOGIN ========== -->
+  <section id="login" class="page-section">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <input type="email" id="loginEmail" placeholder="Email" required>
+      <input type="password" id="loginPassword" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
